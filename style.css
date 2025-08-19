@@ -1,0 +1,83 @@
+/* ====== Thème Navy & Or – global ====== */
+:root{
+  --navy:#232946;         /* bleu nuit */
+  --gold:#eebf3f;         /* or doux */
+  --gold-weak:#fff6cf;    /* or très pâle */
+  --ink:#1f2430;          /* texte principal */
+  --muted:#5e6475;        /* texte secondaire */
+  --bg:#f1f3f7;           /* fond page */
+  --panel:#ffffff;        /* panneau blanc */
+  --ring:#cfe0ff;         /* focus ring */
+  --shadow:0 12px 34px rgba(35,41,70,.10);
+  --rad:22px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",system-ui,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+
+/* ====== En‑tête / Navigation ====== */
+header{position:sticky;top:0;z-index:100;background:var(--navy);color:#fff;padding:16px 6vw;box-shadow:0 6px 14px rgba(0,0,0,.08)}
+header h1{font-size:1.6rem;letter-spacing:.5px;font-weight:800}
+nav{display:flex;gap:30px;flex-wrap:wrap;justify-content:center;margin-top:8px}
+nav a{color:#fff;text-decoration:none;font-weight:600;letter-spacing:.3px;padding:8px 12px;border-radius:18px;transition:.18s}
+nav a:hover,nav a:focus{background:var(--gold);color:var(--navy)}
+
+/* ====== HERO – panneau arrondi centré ====== */
+.hero{max-width:1100px;margin:40px auto;padding:44px 42px;background:var(--panel);border-radius:28px;box-shadow:var(--shadow);display:grid;grid-template-columns:1.2fr .9fr;gap:28px;align-items:center}
+.hero h2{font-size:2.2rem;font-weight:900;letter-spacing:.5px;color:#10162b}
+#typing{min-height:2.6rem}
+.hero p{color:var(--muted);font-size:1.05rem;margin-top:10px}
+.hero img{grid-column:2;border-radius:50%;width:220px;height:220px;object-fit:cover;border:4px solid var(--gold);box-shadow:0 10px 28px rgba(0,0,0,.12);justify-self:center}
+.btn{display:inline-block;background:#111a33;color:#fff !important;padding:12px 26px;border-radius:28px;text-decoration:none;font-weight:800;letter-spacing:.3px;margin-top:14px;box-shadow:0 10px 22px rgba(17,26,51,.25);transition:.18s}
+.btn:hover{transform:translateY(-2px);background:var(--gold);color:var(--navy)!important}
+
+/* ====== Sections (cartes blanches) ====== */
+section{max-width:1100px;margin:34px auto;padding:26px 6vw;background:var(--panel);border-radius:var(--rad);box-shadow:var(--shadow)}
+section h2{font-size:1.8rem;font-weight:900;margin-bottom:18px;color:#121733;border-left:8px solid var(--gold);padding-left:12px;border-radius:10px;background:linear-gradient(90deg,var(--gold-weak) 0%,rgba(255,255,255,0) 70%)}
+section h3{color:#2a3757;margin:18px 0 10px;font-size:1.15rem}
+section p{color:var(--muted)}
+section ul{margin:8px 0 8px 18px}
+section ul li{margin:8px 0}
+
+/* ====== Compétences (pills) ====== */
+.skills{list-style:none;display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.skills li{background:var(--gold);color:var(--navy);padding:10px 16px;border-radius:22px;font-weight:700;box-shadow:0 6px 14px rgba(238,191,63,.22);transition:.18s}
+.skills li:hover{transform:translateY(-2px);background:var(--navy);color:#fff}
+
+/* ====== COURS – cartes en grille ====== */
+/* Si possible, ajoute class="cours" sur la section des cours pour activer la grille */
+section.cours .course-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:6px}
+section.cours .course-card{position:relative;background:#fff;border:1px solid #eef1f6;border-radius:18px;padding:16px 18px;box-shadow:0 10px 22px rgba(35,41,70,.10);transition:.18s}
+section.cours .course-card::before{content:"";position:absolute;inset:0 auto 0 0;width:6px;background:var(--gold);border-radius:18px 0 0 18px}
+section.cours .course-card h3{margin-bottom:6px}
+section.cours .meta{color:#6a7286;font-size:.92rem;margin-bottom:10px}
+section.cours .actions{display:flex;gap:10px;flex-wrap:wrap}
+section.cours .actions a{display:inline-block;padding:8px 14px;border-radius:18px;background:#f3f6fb;border:1px solid #e7edf8;text-decoration:none;color:#0f1830;font-weight:700}
+section.cours .course-card:hover{transform:translateY(-4px);box-shadow:0 16px 30px rgba(35,41,70,.16)}
+
+/* ====== FORMULAIRE CONTACT – pile verticale ====== */
+form{max-width:620px;background:#f7f8fd;border:1px solid #e7ecf7;border-radius:18px;padding:18px 16px;display:flex;flex-direction:column;gap:14px;box-shadow:0 8px 18px rgba(35,41,70,.06)}
+label{font-weight:800;color:#1a2240}
+input,textarea{width:100%;border:1.6px solid #d7e3fb;border-radius:10px;padding:12px 14px;font-size:1rem;background:#fff;transition:border .16s, box-shadow .16s}
+input:focus,textarea:focus{outline:none;border-color:#98b8ff;box-shadow:0 0 0 4px rgba(152,184,255,.24)}
+textarea{min-height:120px;resize:vertical}
+button[type=submit]{align-self:flex-start;background:#162040;color:#fff;border:none;border-radius:40px;padding:14px 28px;font-weight:900;letter-spacing:.3px;cursor:pointer;box-shadow:0 12px 22px rgba(22,32,64,.25);transition:.18s}
+button[type=submit]:hover{background:var(--gold);color:var(--navy);transform:translateY(-2px)}
+
+/* ====== Pied de page ====== */
+footer{max-width:1100px;margin:26px auto 34px;background:transparent;color:#6b7287;text-align:center;padding:6px 6vw}
+
+/* ====== Responsive ====== */
+@media (max-width:980px){
+  .hero{grid-template-columns:1fr; text-align:center}
+  .hero img{grid-column:1; order:-1; margin-top:8px}
+}
+@media (max-width:640px){
+  header h1{font-size:1.2rem}
+  nav{gap:14px}
+  .hero{padding:28px 20px}
+  section{padding:22px 18px}
+  section h2{font-size:1.4rem}
+}
+
+
